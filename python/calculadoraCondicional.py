@@ -13,4 +13,26 @@ while True:
     opcion = input("Elige una opcion: ")
 
     if opcion == "1":
-        num1
+        num1 = input ("Ingresa  el primer numero")
+        num1 = int (num1)
+        num2 = input ("ingresa el segundo numero")
+        num2 = int (num2)
+        print ("El resultado de la multiplicacion es:" , num1 * num2)
+
+    elif opcion == "2":
+        num1 = input ("Ingresa el primer numero")
+        num1 = int (num1)
+        num2 = input ("Ingresa el segundo numero")
+        num2 = int (num2)   
+        print ("El resultado de la division es:" , num1 / num2)
+    elif opcion == "3":
+        print ("!Gracias por usar la calculadora¡")
+        break    
+
+    else:
+        print("Opcion incorrecta. intenta nuevamente.")
+
+    #Aqui podemos agregar mas operaciones , como suma y resta.
+print("===============================")
+print("       ¡Hasta pronto")
+print("===============================")                  
